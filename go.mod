@@ -3,7 +3,7 @@ module github.com/qaribhaider/ollama-to-lmstudio-symlinks
 go 1.26.1
 
 require (
-	github.com/charmbracelet/huh v1.0.0
+	github.com/charmbracelet/huh v1.0.1
 	github.com/charmbracelet/lipgloss v1.1.0
 )
 
