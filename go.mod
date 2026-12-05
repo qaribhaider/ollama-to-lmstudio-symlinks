@@ -4,7 +4,7 @@ go 1.26.1
 
 require (
 	github.com/charmbracelet/huh v1.0.0
-	github.com/charmbracelet/lipgloss v1.1.0
+	github.com/charmbracelet/lipgloss v1.1.1
 )
 
 require (
